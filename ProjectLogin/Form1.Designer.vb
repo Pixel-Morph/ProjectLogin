@@ -28,6 +28,8 @@ Partial Class Form1
         PictureBox1 = New PictureBox()
         TextBox1 = New TextBox()
         TextBox2 = New TextBox()
+        CheckBox1 = New CheckBox()
+        Button2 = New Button()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -35,7 +37,7 @@ Partial Class Form1
         ' 
         Button1.BackColor = Color.Black
         Button1.ForeColor = Color.White
-        Button1.Location = New Point(339, 242)
+        Button1.Location = New Point(402, 211)
         Button1.Name = "Button1"
         Button1.Size = New Size(75, 23)
         Button1.TabIndex = 0
@@ -46,12 +48,11 @@ Partial Class Form1
         ' 
         Label1.AutoSize = True
         Label1.BackColor = Color.Transparent
-        Label1.BorderStyle = BorderStyle.Fixed3D
-        Label1.Font = New Font("Tahoma", 9F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label1.Font = New Font("Algerian", 12.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label1.ForeColor = Color.White
-        Label1.Location = New Point(238, 185)
+        Label1.Location = New Point(275, 124)
         Label1.Name = "Label1"
-        Label1.Size = New Size(64, 16)
+        Label1.Size = New Size(104, 19)
         Label1.TabIndex = 1
         Label1.Text = "UserName"
         ' 
@@ -59,23 +60,23 @@ Partial Class Form1
         ' 
         Label2.AutoSize = True
         Label2.BackColor = Color.Transparent
-        Label2.BorderStyle = BorderStyle.Fixed3D
         Label2.FlatStyle = FlatStyle.Popup
-        Label2.Font = New Font("Tahoma", 9.75F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
+        Label2.Font = New Font("Algerian", 12.75F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         Label2.ForeColor = Color.White
-        Label2.Location = New Point(238, 220)
+        Label2.Location = New Point(275, 155)
         Label2.Name = "Label2"
         Label2.RightToLeft = RightToLeft.No
-        Label2.Size = New Size(64, 18)
+        Label2.Size = New Size(103, 19)
         Label2.TabIndex = 2
         Label2.Text = "Password"
         ' 
         ' PictureBox1
         ' 
-        PictureBox1.Image = My.Resources.Resources.download
-        PictureBox1.Location = New Point(217, 12)
+        PictureBox1.BackColor = Color.Black
+        PictureBox1.Image = My.Resources.Resources.received_756787450489656
+        PictureBox1.Location = New Point(12, 12)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(252, 253)
+        PictureBox1.Size = New Size(257, 251)
         PictureBox1.SizeMode = PictureBoxSizeMode.Zoom
         PictureBox1.TabIndex = 3
         PictureBox1.TabStop = False
@@ -83,19 +84,42 @@ Partial Class Form1
         ' TextBox1
         ' 
         TextBox1.BackColor = SystemColors.ButtonFace
-        TextBox1.Location = New Point(319, 178)
+        TextBox1.Location = New Point(385, 124)
         TextBox1.Name = "TextBox1"
-        TextBox1.Size = New Size(122, 23)
+        TextBox1.Size = New Size(108, 23)
         TextBox1.TabIndex = 4
         ' 
         ' TextBox2
         ' 
         TextBox2.BackColor = SystemColors.Control
-        TextBox2.Location = New Point(319, 215)
+        TextBox2.Location = New Point(385, 155)
         TextBox2.Name = "TextBox2"
-        TextBox2.Size = New Size(122, 23)
+        TextBox2.Size = New Size(108, 23)
         TextBox2.TabIndex = 5
         TextBox2.UseSystemPasswordChar = True
+        ' 
+        ' CheckBox1
+        ' 
+        CheckBox1.AutoSize = True
+        CheckBox1.BackColor = Color.Transparent
+        CheckBox1.ForeColor = SystemColors.HighlightText
+        CheckBox1.Location = New Point(385, 188)
+        CheckBox1.Name = "CheckBox1"
+        CheckBox1.Size = New Size(108, 19)
+        CheckBox1.TabIndex = 6
+        CheckBox1.Text = "Show Password"
+        CheckBox1.UseVisualStyleBackColor = False
+        ' 
+        ' Button2
+        ' 
+        Button2.BackColor = Color.Black
+        Button2.ForeColor = Color.White
+        Button2.Location = New Point(402, 240)
+        Button2.Name = "Button2"
+        Button2.Size = New Size(75, 23)
+        Button2.TabIndex = 7
+        Button2.Text = "Cancel"
+        Button2.UseVisualStyleBackColor = False
         ' 
         ' Form1
         ' 
@@ -103,7 +127,9 @@ Partial Class Form1
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.DarkGray
         BackgroundImage = My.Resources.Resources.download__3_
-        ClientSize = New Size(656, 390)
+        ClientSize = New Size(531, 279)
+        Controls.Add(Button2)
+        Controls.Add(CheckBox1)
         Controls.Add(TextBox2)
         Controls.Add(TextBox1)
         Controls.Add(Label2)
@@ -111,7 +137,8 @@ Partial Class Form1
         Controls.Add(Button1)
         Controls.Add(PictureBox1)
         Name = "Form1"
-        Text = "FADEDManila"
+        StartPosition = FormStartPosition.CenterScreen
+        Text = "UrbanBlades"
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
@@ -123,5 +150,7 @@ Partial Class Form1
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents TextBox1 As TextBox
     Friend WithEvents TextBox2 As TextBox
+    Friend WithEvents CheckBox1 As CheckBox
+    Friend WithEvents Button2 As Button
 
 End Class
